@@ -23,6 +23,7 @@ A single-page, self-contained web app that helps new employees find answers fast
 | File | Purpose |
 | --- | --- |
 | `index.html` | The entire app — markup, styles, content, and logic in one file. |
+| `ai-helpers.html` | AI helpers for RJ teachers: copy-paste prompts for Claude or ChatGPT (Canvas & tools helper, Canvas page designer, IPP lesson planner). Replaced the school's custom GPTs, which OpenAI removed in Dec 2026. |
 | `favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Site icons (same set used across RJ Ed Tech pages). |
 
 The Regis Jesuit wordmark and crest are embedded directly in `index.html`, so no logo image files are needed.
